@@ -4,10 +4,10 @@
 
 0 - Make sure you are up to date with the latest main branch and create a new branch
 ```
-git fetch --prune
-git checkout main
-git pull
-git checkout -b new_branch_name
+git fetch --prune                 # Fetch all changes and remove deleted branch from local folder
+git checkout main                 # Switch to main branch
+git pull                          # Pull the latest changes (I think it's not needed if fetch was called but unsure)
+git checkout -b new_branch_name   # Switch to a new branch
 ```
 
 1 - Tag the files to be tracked (i.e. the file you modified) and commit
@@ -28,7 +28,8 @@ Go to https://github.com/adehecq/argentiere_pleiades_smb/pulls. A message should
 Once you're done implementing all your changes, click the "merge pull request" button.
 Then you can delete your local and remote branch, either on GitHub, or in command line
 ```
-git checkout main
-git branch -d new_branch_name
-git push origin --delete new_branch_name
+git checkout main                         # switch to main branch
+git branch -d new_branch_name             # delete local branch
+git push origin --delete new_branch_name  # delete remote branch
 ```
+You can check that branches has been delete by displaying the list of all branches (local and remote) with `git branch -a`.
