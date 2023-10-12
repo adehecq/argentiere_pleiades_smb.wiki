@@ -22,6 +22,8 @@ git commit -m "A message to summarize what you did in 1-2 lines"
 if this is a new branch, git will suggest the right command which is  
 `git push --set-upstream origin new_branch_name`
 
+**Steps 1 and 2 can be repeated as many time as you need to make changes.**
+
 **3 - Create your PR on GitHub.**
 
 Go to https://github.com/adehecq/argentiere_pleiades_smb/pulls. A message should show up to suggest to create a new pull request. Click on the "create pull request" button. You can add a title and description of the changes. You can edit these as many times as you want to describe your progress
