@@ -4,8 +4,9 @@
 
 0 - Make sure you are up to date with the latest main branch and create a new branch
 ```
-git checkout main
 git fetch --prune
+git checkout main
+git pull
 git checkout -b new_branch_name
 ```
 
