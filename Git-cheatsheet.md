@@ -1,4 +1,4 @@
-A few git workflows that are useful!
+## A few git workflows that are useful!
 
 ### Create a new branch and a pull request to track/merge changes on GitHub
 
